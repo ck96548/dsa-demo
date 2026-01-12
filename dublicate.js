@@ -25,5 +25,5 @@ function duplicateNum( k, nums){
       
       return false;
 }
-  
+  console.log("satyam")
   console.log(duplicateNum( k, nums))
